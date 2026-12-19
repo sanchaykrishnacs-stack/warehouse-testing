@@ -1,0 +1,10 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"in 11 then out 1 for SKU-001 in WH-B: both accepted, stock = 10",,,output/test-log.txt
+T02,Missing or empty input,"Empty CSV (header only) gives 0 movements, no crash. Blank sku is rejected with 'sku is missing' and not replaced by a default",,,output/test-log.txt
+T03,Constraint violation,"out 9 of SKU-002 in WH-A with stock 0 is rejected with 'insufficient stock'; stock stays 0",,,output/test-log.txt
+T04,Invalid values,"quantity 0 / -5 / abc and direction 'sideways' are each rejected; no stock created",,,output/test-log.txt
+T05,Duplicate movement_id,"Second submission of M1 is rejected as duplicate; stock stays 5",,,output/test-log.txt
+T06,Concurrent adds,"100 threads each add 1 to the same SKU/warehouse: final stock exactly 100",,,output/test-log.txt
+T07,Concurrent mixed in/out,"Start 50; 50 threads in +1 and 50 threads out -1: final stock 50",,,output/test-log.txt
+T08,Concurrent overselling,"Stock 10; 50 threads each out 1: exactly 10 accepted, 40 rejected, final stock 0",,,output/test-log.txt
+T09,Full practice dataset,"24 records read; 17 accepted, 7 rejected (all 'insufficient stock'); no negative stock",,,"output/stock-report.csv, output/rejected-movements.csv"

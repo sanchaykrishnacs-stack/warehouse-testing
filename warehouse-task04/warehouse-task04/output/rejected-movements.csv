@@ -1,0 +1,8 @@
+movement_id,sku,direction,quantity,warehouse,reason
+MOVEMENT-0002,SKU-002,out,9,WH-A,insufficient stock: have 0, out 9
+MOVEMENT-0005,SKU-005,out,3,WH-B,insufficient stock: have 0, out 3
+MOVEMENT-0008,SKU-008,out,7,WH-B,insufficient stock: have 0, out 7
+MOVEMENT-0010,SKU-002,out,6,WH-A,insufficient stock: have 0, out 6
+MOVEMENT-0013,SKU-005,out,10,WH-A,insufficient stock: have 0, out 10
+MOVEMENT-0018,SKU-002,out,8,WH-A,insufficient stock: have 0, out 8
+MOVEMENT-0020,SKU-004,out,5,WH-A,insufficient stock: have 0, out 5

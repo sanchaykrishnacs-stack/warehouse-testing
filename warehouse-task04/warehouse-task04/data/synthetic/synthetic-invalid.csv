@@ -1,0 +1,11 @@
+mvn movement_id,sku,direction,quantity,warehouse
+# SYNTHETIC - fictional data for testing invalid movements
+S-001,SKU-001,in,10,WH-A
+S-002,SKU-001,in,0,WH-A
+S-003,SKU-001,in,-5,WH-A
+S-004,SKU-001,in,abc,WH-A
+S-005,SKU-001,sideways,5,WH-A
+S-006,,in,5,WH-A
+S-007,SKU-001,out,50,WH-A
+S-001,SKU-001,in,10,WH-A
+S-008,SKU-001,out,4,WH-A
